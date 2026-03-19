@@ -45,4 +45,4 @@ Any email and password works. Select a role to explore different views:
 ## Full Stack Version
 
 The full backend version includes Django 5, PostgreSQL, WebSockets, Celery, Stripe, and Docker.
-See `medibook_fullstack_v4.zip` for the complete stack.
+
